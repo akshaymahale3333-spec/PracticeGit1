@@ -24,6 +24,8 @@ test('Valid Login', async ({ page }) =>{
     const status =await cart.checkProductInCart("Samsung galaxy s6");
     expect(await status).toBe(true);
 
+    console.log("Practice 1st push")
+
 
 
    
