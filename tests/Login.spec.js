@@ -25,6 +25,7 @@ test('Valid Login', async ({ page }) =>{
     expect(await status).toBe(true);
 
     console.log("Practice 1st push")
+    console.log("Practice 2st push")
 
 
 
